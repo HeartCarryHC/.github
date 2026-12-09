@@ -7,6 +7,10 @@
   Made with care, one project at a time.
 </p>
 
+<p align="center">
+  <a href="https://discord.gg/aXdfRcAaG7"><img alt="Join the HeartCarry Discord" src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white"></a>
+</p>
+
 ---
 
 ## Minecraft mods
@@ -24,7 +28,7 @@ Drivable steam and express trains on vanilla rails. Ride together with friends, 
   <img src="assets/trains-bridge.jpg" alt="A steam train crossing a stone bridge" width="80%">
 </p>
 
-More mods are on the way. Follow HeartCarry on [Modrinth](https://modrinth.com/user/HeartCarry) or [CurseForge](https://www.curseforge.com/members/heartcarry/projects) to catch the next one.
+More mods are on the way. Follow HeartCarry on [Modrinth](https://modrinth.com/user/HeartCarry) or [CurseForge](https://www.curseforge.com/members/heartcarry/projects) to catch the next one. Questions, bugs or ideas for a mod? Come say hi on [Discord](https://discord.gg/aXdfRcAaG7).
 
 ## Apps
 
