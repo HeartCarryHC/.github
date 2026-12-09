@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="HeartCarry banner" width="100%">
+  <img src="assets/banner.png" alt="HeartCarry banner" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/logo.jpg" alt="HeartCarry logo" width="140">
+  <img src="assets/logo.png" alt="HeartCarry logo" width="140">
 </p>
 
 <h3 align="center">Dream · Craft · Create</h3>
