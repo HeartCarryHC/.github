@@ -25,7 +25,19 @@ Drivable steam and express trains on vanilla rails. Ride together with friends, 
 <br clear="left">
 
 <p align="center">
-  <img src="assets/trains-bridge.jpg" alt="A steam train crossing a stone bridge" width="80%">
+  <img src="assets/trains-collage.jpg" alt="HeartCarry Trains: steam and express trains, riding with friends, autopilot" width="60%">
+</p>
+
+<img src="assets/companions-icon.png" alt="HeartCarry Companions: the Ember Fox" width="96" align="left">
+
+**🦊 HeartCarry Companions**<br>
+Sixteen magical animal friends, each living in its own biome. Find them, win their trust with their secret favourite food, and they help you out: a fox whose tail lights up caves, a beetle that pulls in your loot, a bear you can ride. A little journal keeps track of everyone you meet.<br>
+<sub>Coming soon · NeoForge · Minecraft 26.3</sub>
+
+<br clear="left">
+
+<p align="center">
+  <img src="assets/companions-collage.png" alt="HeartCarry Companions: all sixteen companions and their items" width="100%">
 </p>
 
 More mods are on the way. Follow HeartCarry on [Modrinth](https://modrinth.com/user/HeartCarry) or [CurseForge](https://www.curseforge.com/members/heartcarry/projects) to catch the next one. Questions, bugs or ideas for a mod? Come say hi on [Discord](https://discord.gg/aXdfRcAaG7).
