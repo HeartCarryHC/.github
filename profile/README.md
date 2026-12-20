@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/aXdfRcAaG7"><img alt="Join the HeartCarry Discord" src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white"></a>
+  <a href="https://discord.gg/xpsKYyTgGK"><img alt="Join the HeartCarry Discord" src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white"></a>
 </p>
 
 ---
@@ -40,7 +40,7 @@ Sixteen magical animal friends, each living in its own biome. Find them, win the
   <img src="assets/companions-collage.png" alt="HeartCarry Companions: all sixteen companions and their items" width="100%">
 </p>
 
-More mods are on the way. Follow HeartCarry on [Modrinth](https://modrinth.com/user/HeartCarry) or [CurseForge](https://www.curseforge.com/members/heartcarry/projects) to catch the next one. Questions, bugs or ideas for a mod? Come say hi on [Discord](https://discord.gg/aXdfRcAaG7).
+More mods are on the way. Follow HeartCarry on [Modrinth](https://modrinth.com/user/HeartCarry) or [CurseForge](https://www.curseforge.com/members/heartcarry/projects) to catch the next one. Questions, bugs or ideas for a mod? Come say hi on [Discord](https://discord.gg/xpsKYyTgGK).
 
 ## Apps
 
